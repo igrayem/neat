@@ -1,0 +1,11 @@
+{
+  "name": "neat",
+  "version": "0.0.0",
+  "description": "JS/TS NeuroEvolution of Augmenting Topologies Framework",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": ["neat"],
+  "author": "Gabin BERNARD",
+  "license": "ISC",
+  "type": "module"
+}
